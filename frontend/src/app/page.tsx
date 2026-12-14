@@ -3,6 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useState, useRef } from "react";
+import { ReflectionBookletBanner, ReflectionBookletCard } from "@/components/ReflectionBookletDraft";
 
 export default function Home() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -331,6 +332,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* DRAFT Variant A */}
+      <ReflectionBookletBanner />
 
       {/* ===== HIDDEN GENIUS SECTION ===== */}
       <section className="relative px-6 py-[40px] lg:py-[100px]">
@@ -1069,6 +1073,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* DRAFT Variant B */}
+      <ReflectionBookletCard />
 
       {/* ===== WORK WITH ME SECTION ===== */}
       <section id="work-with-me" className="relative px-6 pb-[40px] pt-0 lg:pb-[80px] lg:pt-0">
