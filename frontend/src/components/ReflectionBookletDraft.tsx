@@ -39,16 +39,17 @@ export function ReflectionBookletBanner() {
 
             <div className="flex flex-col items-center gap-4 text-center lg:items-start lg:text-left">
               <p className="text-[14px] font-bold uppercase tracking-[0.08em] text-[#ed6606]">
-                Free download · 2026 / 2027
+                Free download
               </p>
               <p className="text-[36px] font-bold leading-[1.1] text-white lg:text-[48px]" style={{ fontVariationSettings: "'opsz' 48, 'wdth' 87.5" }}>
+                <span className="block text-[26px] lg:text-[36px]">Your year in review</span>
                 Reflection{" "}
                 <span className="uppercase" style={{ fontVariationSettings: "'opsz' 72, 'wdth' 75" }}>
                   Booklet
                 </span>
               </p>
               <p className="max-w-[520px] text-[18px] leading-[1.3] text-[#a7c9eb] lg:text-[20px]">
-                Look back on 2026. Imagine what you want to make of 2027. A guided booklet for a quiet afternoon: bring a pen, your calendar and 2–3 hours.
+                Look back on 2026 and imagine what you want to make of 2027. A guided booklet with the same questions I use with my clients at the end of the year.
               </p>
               <a
                 href={BOOKLET_URL}
@@ -97,7 +98,7 @@ export function ReflectionBookletCard() {
                 Download for free
               </a>
               <p className="text-[15px] leading-[1.3] text-[#94857a]">
-                PDF · 23 pages · no sign-up needed
+                PDF · 32 pages · no sign-up needed
               </p>
             </div>
 
