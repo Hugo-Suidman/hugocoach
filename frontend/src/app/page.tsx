@@ -3,7 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useState, useRef } from "react";
-import { ReflectionBookletBanner, ReflectionBookletCard } from "@/components/ReflectionBookletDraft";
+import { ReflectionBookletBanner } from "@/components/ReflectionBooklet";
 
 export default function Home() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -333,7 +333,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* DRAFT Variant A */}
+      {/* TEMPORARY: Reflection Booklet banner (free PDF at /reflection) */}
       <ReflectionBookletBanner />
 
       {/* ===== HIDDEN GENIUS SECTION ===== */}
@@ -1073,9 +1073,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
-      {/* DRAFT Variant B */}
-      <ReflectionBookletCard />
 
       {/* ===== WORK WITH ME SECTION ===== */}
       <section id="work-with-me" className="relative px-6 pb-[40px] pt-0 lg:pb-[80px] lg:pt-0">
