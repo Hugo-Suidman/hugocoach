@@ -1,9 +1,8 @@
 import Image from "next/image";
 
 // DRAFT — temporary Reflection Booklet section. Not approved, not deployed.
-// BOOKLET_URL is a placeholder until the hosting decision is made
-// (self-hosted /public PDF vs. Google Drive vs. DocSend).
-const BOOKLET_URL = "#";
+// /reflection redirects to the self-hosted PDF (see next.config.ts).
+const BOOKLET_URL = "/reflection";
 
 function BookletMockup({ className = "" }: { className?: string }) {
   return (
